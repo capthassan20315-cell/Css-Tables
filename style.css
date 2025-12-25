@@ -1,0 +1,38 @@
+* {
+  text-align: center;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: orange;
+}
+
+.purple-color {
+  color: purple;
+}
+
+.green-color {
+  color: green;
+}
+
+th {
+  background-color: greenyellow;
+}
+
+div {
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  text-transform: capitalize;
+  border-collapse: collapse;
+  height: 150px;
+  width: 70%;
+}
+
+th,
+td {
+  border: 1px solid greenyellow;
+  padding: 15px;
+}
